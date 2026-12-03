@@ -29,7 +29,7 @@ function showCharts(data) {
             `;
 }
 
-function drawCharts(data) {
+function drawCharts(piedata) {
   // Chart.js is loaded by a <script> tag in index.html. If it didn't load, say so instead of breaking.
   if (typeof Chart === 'undefined') {
     document.querySelector('.charts-grid').innerHTML =
@@ -43,7 +43,7 @@ function drawCharts(data) {
   // Example: count inspections by type of business.
   //
        const counts = {};
-       data.forEach((item) => {
+       piedata.forEach((item) => {
        counts[item.category] = (counts[item.category] || 0) + 1;
      });
        const labels = Object.keys(counts);
@@ -76,7 +76,7 @@ function drawCharts(data) {
 
 
 const countstwo = {};
-       data.forEach((item) => {
+       piedata.forEach((item) => {
        countstwo[item.city] = (countstwo[item.city] || 0) + 1;
      });
        const labelstwo = Object.keys(countstwo);
