@@ -17,27 +17,27 @@
   function orNotListedsecond(value) {
   return value === '------' || value === 'N/A' || value === undefined ? '' : value;
   }
+  
 
+  
   function showTable(data) {
-  console.log("MY TABLE FILE IS RUNNING");
-  const rowsHTML = data.map(
-       /*html*/ 
-      (inspection) => `
-                <tr>
-                <td>${orNotListed(inspection.name)}</td>    
-                <td>${orNotListed(inspection.category)}</td>
-                <td>${inspection.address_line_1}, ${orNotListedsecond(inspection.address_line_2)} ${inspection.city}, ${inspection.state}</td>
-                <td>${inspection.inspection_date}</td>
-                    <td>${orNotListed(inspection.inspection_results)}</td> 
-                </tr>
+  const rowsHTML = data.filter((inspection) => inspection.inspection_results === "Compliant - No Health Risk")
+    .map((inspection) => `
+            <tr>
+            <td>${orNotListed(inspection.name)}</td>    
+            <td>${orNotListed(inspection.category)}</td>
+            <td>${inspection.address_line_1}, ${orNotListedsecond(inspection.address_line_2)} ${inspection.city}, ${inspection.state}</td>
+            <td>${inspection.inspection_date}</td>
+                <td>${orNotListed(inspection.inspection_results)}</td> 
+            </tr>
             `
-    )
+        )
     .join("");
      /*html*/ 
   return `
-                <h2 class = "view-title"> Table view - For Inspectors</h2>
+                <h2 class = "view-title"> Table view </h2>
                 <table class="restaurant-table">
-                <caption><i>Table showing the name, category, location and inspection results for each restaurant </i></caption>
+                <caption><i>Table showing the name, category and location of restaurants with no compliance issues</i></caption>
                 <thead>
                     <tr>
                     <th scope="col">Name</th>
