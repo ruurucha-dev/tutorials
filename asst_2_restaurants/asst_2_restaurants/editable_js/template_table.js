@@ -20,9 +20,9 @@
   
 
   
-  function showTable(data) {
-  const rowsHTML = data.filter((inspection) => inspection.inspection_results === "Compliant - No Health Risk")
-    .map((inspection) => `
+  function showTable(compliantrests) {
+  const rowsHTML = compliantrests.filter((compliantlist) => compliantlist.inspection_results === "Compliant - No Health Risk")
+    .map((list) => `
             <tr>
             <td>${orNotListed(inspection.name)}</td>    
             <td>${orNotListed(inspection.category)}</td>
