@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spell Finder</title>
+    <link rel="stylesheet" href="homepage.css">
+    <script src="https://kit.fontawesome.com/00dc47af08.js" crossorigin="anonymous"></script>
+  </head>
+  <body>
+    <div class="top-nav">
+      <div class="top-nav-decoration"> 
+        <img class="top-nav-deco-img" src="images/finalhalf1.svg" alt="decorative illustration with sparkles"> 
+      </div>
+      <div class="top-nav-logo">
+        <p class="top-nav-text">Spell Finder</p>
+      </div>
+      <div class="top-nav-decoration"> 
+        <img class="top-nav-deco-img" src="images/finalhalf2.svg" alt="decorative illustration with sparkles">
+      </div>
+    </div>
+
+    <div id="chart-view" class="chart-view">
+      <!-- tooltip: on hover -->
+      <div id="tooltip"></div> <!--the ids can be used by js & css to extract and refer to html elements-->
+
+      <!-- pop-up: on click -->
+      <div class="spell-popup" id="spell-popup">
+        <div class="InnerPopUp"> 
+          <h2 class="PopUpTitle" id="popup-title">Spell Info</h2>
+          <button class="close-btn" id="close-popup">✕</button>
+        </div>
+        <dotlottie-wc id="popup-animation" src="images/crystal-animation-lottie.lottie" autoplay loop style="display: block; width: 80%; height: 80%; margin: 0 auto;"></dotlottie-wc>
+        <p id="popup-description"></p>
+        <p id="popup-color"></p>
+      </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@observablehq/plot@0.6"></script>
+    <script src="https://unpkg.com/@lottiefiles/dotlottie-wc@latest/dist/dotlottie-wc.js" type="module"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
