@@ -1,0 +1,143 @@
+[
+ {
+   "Spell-id": 1,
+   "SpellName": "Mirabel",
+   "Description": "Summons an object",
+   "Color": "Soft gold",
+   "Gesture": ""
+ },
+ {
+   "Spell id": 2,
+   "SpellName": "Kindelo",
+   "Description": "small explosion",
+   "Color": "Orange-white",
+   "Gesture": ""
+ },
+ {
+   "Spell id": 3,
+   "SpellName": "Auvelle",
+   "Description": "reveals secret passage",
+   "Color": "Pale teal",
+   "Gesture": ""
+ },
+ {
+   "Spell id": 4,
+   "SpellName": "Lumenor",
+   "Description": "conjures a ghost",
+   "Color": "Ghostly blue-white",
+   "Gesture": ""
+ },
+ {
+   "Spell id": 5,
+   "SpellName": "Ignari",
+   "Description": "conjures flames",
+   "Color": "Deep red-orange",
+   "Gesture": "Cup your hand, and then move fingers individually"
+ },
+ {
+   "Spell id": 6,
+   "SpellName": "Aeris",
+   "Description": "makes objects fly",
+   "Color": "Sky blue",
+   "Gesture": "keep palm open horizontally and move fingers individually"
+ },
+ {
+   "Spell id": 7,
+   "SpellName": "Obscura",
+   "Description": "creates a smokescreen",
+   "Color": "Charcoal gray",
+   "Gesture": ""
+
+ },
+ {
+   "Spell id": 8,
+   "SpellName": "Misel",
+   "Description": "condensation on screen",
+   "Color": "Frosted silver",
+   "Gesture": ""
+ },
+ {
+   "Spell id": 9,
+   "SpellName": "Restora",
+   "Description": "fixes broken object",
+   "Color": "Warm green",
+   "Gesture": ""
+ },
+ {
+   "Spell id": 10,
+   "SpellName": "Sylphine",
+   "Description": "levitates object",
+   "Color": "Lavender",
+   "Gesture": ""
+ },
+ {
+   "Spell id": 11,
+   "SpellName": "Aquilla",
+   "Description": "water making spell?",
+   "Color": "Deep ocean blue",
+   "Gesture": ""
+ },
+ {
+   "Spell id": 12,
+   "SpellName": "Trovella",
+   "Description": "conjures chests",
+   "Color": "Rich brown with gold sparks",
+   "Gesture": "Draw a rectangle in the air with both index fingers"
+ },
+ {
+   "Spell id": 13,
+   "SpellName": "Aperion",
+   "Description": "opens/unlocks chests",
+   "Color": "Bright brass",
+   "Gesture": "Open your index finder and thumb across from each other and turn from vertical axis to horizontal axis"
+ },
+ {
+   "Spell id": 14,
+   "SpellName": "Elusar",
+   "Description": "turns you invisible",
+   "Color": "Radiant gold",
+   "Gesture": "Wave your hand with palm open, twice"
+ },
+ {
+   "Spell id": 15,
+   "SpellName": "Dilatha",
+   "Description": "Shrinks or enlarges an object",
+   "Color": "Warm white-yellow",
+   "Gesture": "Pinch fingers in zoom in or zoom out gesture"
+ },
+ {
+   "Spell id": 16,
+   "SpellName": "Verdanya",
+   "Description": "instantly grows plants or vines",
+   "Color": "Icy cyan",
+   "Gesture": "Cup your hand in a tear drop shape and open slowly"
+ },
+ {
+   "Spell id": 17,
+   "SpellName": "Wanderel",
+   "Description": "transports you to another city",
+   "Color": "Electric violet",
+   "Gesture": "Spin your index finger in circular motion"
+ },
+ {
+   "Spell id": 18,
+   "SpellName": "Florenne",
+   "Description": "blooms a flower",
+   "Color": "Translucent silver",
+   "Gesture": "Close and then open fist slowly"
+ },
+ {
+   "Spell id": 19,
+   "SpellName": "Slumbaria",
+   "Description": "closes the flower",
+   "Color": "Deep indigo",
+   "Gesture": "Cup a closed fist at chest height, then open the fingers slowly like petals"
+ },
+ {
+   "Spell id": 20,
+   "SpellName": "Gloria",
+   "Description": "Adds a glow behind an object",
+   "Color": "Soft gold",
+   "Gesture": ""
+ }
+]

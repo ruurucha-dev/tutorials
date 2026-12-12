@@ -1,0 +1,148 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,700;1,400;1,700&family=MedievalSharp&display=swap');
+
+:root {
+  /* Spacing scale */
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+
+  /* Colors */
+  --color-bg: #1C1A3A;
+  --color-text: #F4EDDD;
+  --color-secondary: #7B76E0;
+  --color-secondary-light: #C4BDF5;
+
+  /* Typography */
+  --font-body: 'Crimson Pro';
+  --font-display: 'MedievalSharp';
+}
+
+body {
+  background-color: var(--color-bg);
+  margin: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.top-nav {
+  margin: 8px 16px;
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  align-items: center;
+  justify-content: center;
+}
+
+.top-nav-text {
+  font-family: 'MedievalSharp', cursive;
+  color: var(--color-text);
+  font-size: 24px;
+  margin: 0;
+}
+
+.top-nav-logo {
+  margin-right: 16px;
+  margin-left: 16px;
+}
+
+.top-nav-decoration {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  justify-content: center;
+}
+
+.top-nav-deco-img {
+  max-width: 100%;
+  max-height: 60px;
+  height: auto;
+}
+
+.chart-view {
+  position: relative;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 16px;
+  border: 1px solid #F4EDDD;
+  border-radius: 24px;
+  margin-left: auto;
+  margin-right: auto;
+  background-image:
+    linear-gradient(rgba(123, 118, 224, 0.8), rgba(123, 118, 224, 0.8)),
+    url("images/clouds.svg");
+}
+
+svg text {
+  font-family: 'Crimson Pro', serif;
+  font-weight: 700;
+  fill: var(--color-bg);
+  font-size: 28px;
+  cursor: pointer;
+}
+
+svg text.prioritized {
+  fill: var(--color-text);
+}
+
+svg text:hover {
+  fill: var(--color-text);
+}
+
+.occluded {
+  display: none;
+}
+
+.tooltip {
+  display: none;
+  position: absolute;
+}
+
+.tooltip.active {
+  display: block;
+  position: absolute;
+}
+
+.spell-popup {
+  display: none;
+  background-color: #F4EDDD;
+  font-family: 'Crimson Pro', serif;
+  color: var(--color-bg);
+  flex-direction: column;
+  width: 250px;
+  height: fit-content;
+  position: absolute;
+  padding: 12px;
+  border-radius: 20px;
+  z-index: 20;
+}
+
+.spell-popup.active {
+  display: flex;
+}
+
+.PopUpTitle {
+  font-family: 'Crimson Pro', serif;
+  color: var(--color-bg);
+  font-size: 20px;
+  margin: 0;
+}
+
+.InnerPopUp {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.close-btn {
+  padding: 8px;
+  background-color: #F4EDDD;
+  border: none;
+  font-size: 20px;
+  font-weight: 600;
+  font-family: 'MedievalSharp', cursive;
+  cursor: pointer;
+}
